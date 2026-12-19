@@ -24,6 +24,6 @@ char	*get_next_line(int fd);
 size_t	ft_strlen(const char *s);
 char	*ft_strchr(const char *s, char c);
 char	*ft_strjoin(char *holding_area, const char *temp_hold);
-char	*ft_substr(const char **s, size_t start, size_t len);
+char	*ft_substr(const char *s, size_t start, size_t len);
 
 #endif

@@ -39,12 +39,12 @@ char	*ft_strchr(const char *s, char c)
 
 char	*ft_strjoin(char *holding_area, const char *temp_hold)
 {
-	char	*new_holding_area;
+	char	*new_hold_area;
 	size_t	i;
 	size_t	j;
 
-	new_holding_area = malloc(ft_strlen(holding_area) + ft_strlen(temp_hold) + 1);
-	if (!new_holding_area)
+	new_hold_area = malloc(ft_strlen(holding_area) + ft_strlen(temp_hold) + 1);
+	if (!new_hold_area)
 	{
 		free(holding_area);
 		return (NULL);
@@ -52,15 +52,15 @@ char	*ft_strjoin(char *holding_area, const char *temp_hold)
 	i = 0;
 	while (holding_area && holding_area[i])
 	{
-		new_holding_area[i] = holding_area[i];
+		new_hold_area[i] = holding_area[i];
 		i++;
 	}
 	j = 0;
 	while (temp_hold[j])
-		new_holding_area[i++] = temp_hold[j++];
-	new_holding_area[i] = '\0';
+		new_hold_area[i++] = temp_hold[j++];
+	new_hold_area[i] = '\0';
 	free(holding_area);
-	return (new_holding_area);
+	return (new_hold_area);
 }
 
 char	*ft_substr(const char *s, size_t start, size_t len)

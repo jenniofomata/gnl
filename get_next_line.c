@@ -14,24 +14,24 @@
 
 static char	*read_until_line(int fd, char *holding_area)
 {
-	char	*temporary_hold;
+	char	*temp_hold;
 	ssize_t	bytes;
 
-	temporary_hold = malloc((size_t)BUFFER_SIZE + 1);
+	temp_hold = malloc((size_t)BUFFER_SIZE + 1);
 	bytes = 1;
-	if (!temporary_hold)
+	if (!temp_hold)
 		bytes = -1;
 	while (bytes > 0 && !ft_strchr(holding_area, '\n'))
 	{
-		bytes = read(fd, temporary_hold, BUFFER_SIZE);
+		bytes = read(fd, temp_hold, BUFFER_SIZE);
 		if (bytes <= 0)
 			break ;
-		temporary_hold[bytes] = '\0';
-		holding_area = ft_strjoin(holding_area, temporary_hold);
+		temp_hold[bytes] = '\0';
+		holding_area = ft_strjoin(holding_area, temp_hold);
 		if (!holding_area)
 			break ;
 	}
-	free(temporary_hold);
+	free(temp_hold);
 	if (bytes < 0)
 	{
 		free(holding_area);
