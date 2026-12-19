@@ -197,5 +197,5 @@ correct for every case and much easier to reason about.
 AI was used in this project as a tutor and reviewer:
 	- Explaining concepts
 	- Reviewing my code
-	- Finding an running testers (gnlTester, valgrind)
+	- Running testers (gnlTester, valgrind)
 	- Drafting this README
