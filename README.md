@@ -189,7 +189,7 @@ correct for every case and much easier to reason about.
 - [Storage duration and `static` in C (cppreference)](https://en.cppreference.com/w/c/language/storage_duration)
 - [Valgrind quick start](https://valgrind.org/docs/manual/quick-start.html)
 - [Understanding Linuxs File Descriptors, A Deep Dive](https://dev.to/sebastianmarines/understanding-linuxs-file-descriptors-a-deep-dive-into-21-and-redirection-4g5h)
-- [File Handling in C](htps://www.freecodecamp.org/news/file-handling-in-c-how-to-open-close-and-write-to-files/)
+- [File Handling in C](https://www.freecodecamp.org/news/file-handling-in-c-how-to-open-close-and-write-to-files/)
 - [File Descriptors](https://42-cursus.gitbook.io/guide/useful-tools/file-descriptors-fd)
 - [Input Output System Calls in C](https://www.geeksforgeeks.org/c/input-output-system-calls-c-create-open-close-read-write/)
 
