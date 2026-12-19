@@ -194,4 +194,8 @@ correct for every case and much easier to reason about.
 - [Input Output System Calls in C](https://www.geeksforgeeks.org/c/input-output-system-calls-c-create-open-close-read-write/)
 
 ### How AI was used
-Planning, explanations of concepts, review, testing, README draft.
+AI was used in this project as a tutor and reviewer:
+	- Explaining concepts
+	- Reviewing my code
+	- Finding an running testers (gnlTester, valgrind)
+	- Drafting this README
