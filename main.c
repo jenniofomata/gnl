@@ -1,4 +1,3 @@
-cat > ~/eval_main.c << 'EOF'
 #include <fcntl.h>
 #include <stdio.h>
 #include "get_next_line.h"
@@ -21,4 +20,3 @@ int	main(int ac, char **av)
 	printf("-> NULL\n");
 	return (0);
 }
-EOF
